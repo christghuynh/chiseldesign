@@ -4,7 +4,9 @@
 
 Photograph a sketch or the site, add a couple of measurements, and Chisel gives you a 3D model, safety checks with one-click fixes, a cut list, cutting layouts, a shopping list with cost, and voice-guided build steps.
 
-**Try it:** [chiseldesign.work](https://chiseldesign.work) · Built at Hack the Hill III (uOttawa)
+**Try it:** [chiseldesign.work](https://chiseldesign.work) · [live demo](https://YOUR-PROJECT.vercel.app) · Built at Hack the Hill III (uOttawa)
+
+> **Demo mode.** This was a hackathon project and is no longer actively maintained. The original [chiseldesign.work](https://chiseldesign.work) site and its backend have been retired, so a free static demo is now redeployed at the [Vercel link](https://YOUR-PROJECT.vercel.app) above. It runs on saved sample data, so you can click through the full interface (3D model, design flow, cut list, plan, build mode) without a server. The features that need the backend are inactive in this demo: uploading your own sketch for AI parsing, voice speech-to-text, and saving projects. Everything else works. To run the complete app with the backend, see [How it works](#how-it-works) and the deployment notes below.
 
 > **Guidelines, not code compliance.** Chisel checks designs against published guidelines. Its plans are simplified construction models for planning, not engineered designs. Check local bylaws and permit requirements before building.
 
